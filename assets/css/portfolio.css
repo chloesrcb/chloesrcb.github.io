@@ -337,3 +337,59 @@ a:focus-visible, button:focus-visible { outline:3px solid #bd771e; outline-offse
   border-left: 4px solid #286d64;
   margin-top: 40px;
 }
+
+
+.portfolio-research .portfolio-publications {
+  display: grid;
+  gap: 14px;
+}
+
+.portfolio-research .portfolio-publication {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "body date";
+  align-items: start;
+  gap: 20px;
+  padding: 22px;
+  background: white;
+  border: 1px solid #d5e4df;
+  border-radius: 12px;
+}
+
+.portfolio-research .portfolio-pub-body {
+  grid-area: body;
+}
+
+.portfolio-research .portfolio-pub-date {
+  grid-area: date;
+  background: #e4efed;
+  color: #286d64;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.portfolio-research .portfolio-pub-body h4 {
+  margin: 0 0 8px;
+}
+
+.portfolio-research .portfolio-pub-body p {
+  margin: 5px 0;
+}
+
+/* Sur mobile */
+@media (max-width: 700px) {
+  .portfolio-research .portfolio-publication {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "body"
+      "date";
+    gap: 12px;
+  }
+
+  .portfolio-research .portfolio-pub-date {
+    justify-self: start;
+  }
+}
