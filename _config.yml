@@ -135,15 +135,10 @@ defaults:
       path: ""
       type: teaching
     values:
-      layout: single
-      author_profile: true
+      layout: portfolio-course
+      author_profile: false
       share: false
-      output: true
-      toc: true
-      toc_label: "Contents"
-      toc_icon: "swatchbook"
-      sidebar: main
-      classes: wide
+      toc: false
   # _cv
   - scope:
       path: ""

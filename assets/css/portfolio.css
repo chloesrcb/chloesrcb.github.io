@@ -276,6 +276,38 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
   flex-shrink: 0;
 }
 
+/* Individual course pages */
+
+.portfolio-course-back {
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.portfolio-course-body {
+  background: var(--p-white);
+  border: 1px solid var(--p-border);
+  border-radius: var(--p-card-radius);
+  padding: clamp(20px, 4vw, 36px);
+}
+
+.portfolio-course-body h2 {
+  margin: 28px 0 16px;
+  font-size: 1.3rem;
+}
+
+.portfolio-course-body p {
+  margin-bottom: 16px;
+}
+
+.portfolio-course-body li {
+  margin-bottom: 8px;
+}
+
+.portfolio-course-body .portfolio-button {
+  margin-top: 12px;
+}
+
 /* 9. Responsive: one block per breakpoint */
 @media (max-width: 850px) {
   :root { --p-gutter: 40px; }
