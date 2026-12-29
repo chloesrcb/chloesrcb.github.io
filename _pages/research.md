@@ -45,7 +45,7 @@ proceedings:
 - date: May 2024
   title: Modeling moderate and extreme urban rainfall at high spatio-temporal resolution
   authors: C. Serre-Combe, N. Meyer, T. Opitz and G. Toulemonde
-  venue: JDS
+  venue: Journées de Statistique (JDS)
   links:
   - label: Paper
     url: /_data/papers/JDS_2024.pdf
@@ -58,10 +58,26 @@ proceedings:
     url: /_data/papers/JDS_2023.pdf
 talks:
 - year: '2026'
-  date: May
+  date: December
+  event: AFFDU Award Ceremony — Science Outreach Talk
+  title: Générer la pluie à haute résolution spatio-temporelle pour la modélisation hydrologique
+  venue: Castelnau-le-Lez, France
+  links:
+  - label: Slides
+    url: /_data/slides/AFFDU_2026.pdf
+- year: '2026'
+  date: November
   event: Invited Seminar
   title: Spatio-temporal modeling of urban extreme rainfall events at high resolution
-  venue: IMAG · Rencontres Montpellier Sherbrooke
+  venue: IRMA · Université de Strasbourg, France
+  links:
+  - label: Slides
+    url: /_data/slides/IRMA_2026.pdf
+- year: '2026'
+  date: May
+  event: Rencontres Montpellier Sherbrooke
+  title: Spatio-temporal modeling of urban extreme rainfall events at high resolution
+  venue: IMAG · Université de Montpellier, France
   links:
   - label: Slides
     url: /_data/slides/MtpSherb_2026.pdf

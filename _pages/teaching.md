@@ -13,7 +13,6 @@ author_profile: false
   </header>
 
   <section class="portfolio-section" aria-label="Courses">
-
     <ul class="portfolio-course-list">
       {% for course in site.teaching %}
         <li>
@@ -24,7 +23,6 @@ author_profile: false
         </li>
       {% endfor %}
     </ul>
-
   </section>
 
 </main>
