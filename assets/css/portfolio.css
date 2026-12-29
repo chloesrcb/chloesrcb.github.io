@@ -265,3 +265,9 @@ a:focus-visible, button:focus-visible { outline:3px solid #bd771e; outline-offse
     grid-template-columns: 1fr;
   }
 }
+
+.portfolio-hero h1 {
+  font-size: clamp(1.8rem, 3vw, 2.2rem);
+  letter-spacing: -0.035em;
+}
+
