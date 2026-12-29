@@ -2,25 +2,31 @@
 layout: default
 ---
 {% assign course_lang = page.lang | default: 'en' %}
+
 {% if course_lang == 'fr' %}
   {% assign teaching_path = '/fr/teaching/' %}
   {% assign back_label = 'Retour aux enseignements' %}
-  {% assign hours_label = 'heures d’enseignement' %}
 {% else %}
   {% assign teaching_path = '/teaching/' %}
   {% assign back_label = 'Back to Teaching' %}
-  {% assign hours_label = 'teaching hours' %}
 {% endif %}
+
+{% assign year_suffix = page.teaching_year | prepend: ' (' | append: ')' %}
+
 <main id="main" class="portfolio-shell">
   <div class="portfolio-course-back">
     <a href="{{ teaching_path | relative_url }}">← {{ back_label }}</a>
   </div>
+
   <header class="portfolio-academic-header">
     <div>
-      <h1>{{ page.title | escape }}</h1>
-      {% if page.teaching_hours %}<p class="portfolio-academic-intro">{{ page.teaching_hours }} {{ hours_label }}</p>{% endif %}
+      <h1>{{ page.title | remove: year_suffix | escape }}</h1>
+      {% if page.teaching_year %}
+        <p class="portfolio-academic-intro">{{ page.teaching_year }}</p>
+      {% endif %}
     </div>
   </header>
+
   <article class="portfolio-section portfolio-course-body">
     {{ content }}
   </article>

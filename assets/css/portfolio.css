@@ -34,7 +34,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
 .portfolio-shell h1, .portfolio-shell h2, .portfolio-shell h3, .portfolio-shell h4 {
   font-family: inherit; line-height: 1.16; margin: 0; color: var(--p-ink);
 }
-.portfolio-shell h1 { font-size: clamp(2.4rem, 5.3vw, 4rem); letter-spacing: -.055em; font-weight: 740; }
+.portfolio-shell h1 {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  letter-spacing: -.03em;
+  font-weight: 700;
+}
 .portfolio-shell h2 { font-size: clamp(1.45rem, 2.4vw, 2rem); letter-spacing: -.035em; font-weight: 700; }
 .portfolio-shell h3 { font-size: 1.16rem; font-weight: 650; letter-spacing: -.02em; }
 .portfolio-shell h4 { font-size: 1.03rem; font-weight: 650; letter-spacing: -.015em; line-height: 1.35; }
@@ -159,7 +163,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
 .portfolio-cv-header, .portfolio-academic-header { display: flex; justify-content: space-between; align-items: center; }
 .portfolio-cv-header { gap: 28px; padding: 36px; }
 .portfolio-cv-header .portfolio-role { margin: 0; }
-.portfolio-cv-header h1 { font-size: clamp(2.1rem, 4.7vw, 3.35rem); margin: 8px 0 14px; }
+.portfolio-cv-header h1 {margin: 8px 0 14px; }
 .portfolio-cv-header p { font-size: .95rem; }
 .portfolio-downloads { display: grid; gap: 10px; flex-shrink: 0; }
 .portfolio-downloads small { font-size: .7rem; color: var(--p-muted); max-width: 230px; }
@@ -182,7 +186,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
 
 /* 6. Academic pages: Research and Teaching headers */
 .portfolio-academic-header { gap: 32px; padding: 36px 40px; }
-.portfolio-academic-header h1 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.04em; }
+.portfolio-academic-header h1 {letter-spacing: -.04em; }
 .portfolio-shell .portfolio-academic-intro { margin-top: 12px; max-width: 620px; color: var(--p-muted); font-size: .96rem; }
 .portfolio-academic-topics { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; max-width: 260px; flex-shrink: 0; }
 .portfolio-academic-topics span {
@@ -360,4 +364,103 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
   .portfolio-cv-header, .portfolio-academic-header { background: white; padding: 0; border: 0; border-radius: 0; }
   .portfolio-section { margin-top: 24px; }
   .portfolio-timeline-item, .portfolio-publication, .portfolio-course-card { break-inside: avoid; }
+}
+
+
+/* Navigation bilingue */
+
+.masthead .portfolio-bilingual-nav {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1280px;
+  min-height: 68px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.portfolio-nav-brand,
+.portfolio-nav-links,
+.portfolio-nav-languages {
+  display: flex;
+  align-items: center;
+}
+
+.portfolio-nav-brand {
+  gap: 12px;
+  margin-right: auto;
+  font-weight: 700;
+}
+
+.portfolio-nav-brand img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.portfolio-nav-links {
+  gap: 28px;
+}
+
+.masthead .portfolio-bilingual-nav a {
+  color: #f7faf9;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.masthead .portfolio-bilingual-nav a:hover,
+.masthead .portfolio-bilingual-nav a[aria-current] {
+  color: #99c6bf;
+}
+
+/* Sélecteur de langue */
+
+.portfolio-nav-languages {
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid #6b928b;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.portfolio-nav-languages a,
+.portfolio-nav-languages span {
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.portfolio-nav-languages span[aria-current] {
+  background: #99c6bf;
+  color: #193c3a;
+}
+
+/* Recherche */
+
+.portfolio-bilingual-nav .search__toggle {
+  color: #f7faf9;
+  margin: 0;
+  padding: 6px;
+  background: transparent;
+  border: none;
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+  .masthead .portfolio-bilingual-nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 20px;
+  }
+
+  .portfolio-nav-links {
+    order: 4;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
 }
