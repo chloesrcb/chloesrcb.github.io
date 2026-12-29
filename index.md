@@ -18,10 +18,10 @@ translation_url: /fr/
       <p class="portfolio-role">PhD in Statistics · ATER</p>
       <p class="portfolio-institutions"><a href="https://www.umontpellier.fr/">University of Montpellier</a> · <a href="https://imag.umontpellier.fr/">IMAG</a> · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
       <p class="portfolio-summary">Extreme value theory · Geostatistics · Hydrometeorology</p>
-      <div class="portfolio-actions">
+      <!-- <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/cv/' | relative_url }}">View my CV</a>
-      </div>
+      </div> -->
        <div class="portfolio-socials">
         <a href="mailto:chloe.serre-combe@umontpellier.fr">
           <i class="fas fa-envelope" aria-hidden="true"></i> Email
