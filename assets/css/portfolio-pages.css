@@ -1,0 +1,104 @@
+/* Research and teaching: append to the existing portfolio.css. */
+.portfolio-academic-shell .portfolio-academic-header {
+  isolation:isolate; position:relative; overflow:hidden;
+  display:flex; justify-content:space-between; align-items:center;
+  gap:32px; padding:36px 40px; background:var(--p-light,#e4efed);
+  border:1px solid var(--p-border,#d5e4df); border-radius:20px;
+}
+.portfolio-academic-shell .portfolio-academic-header::after {
+  content:""; position:absolute; width:380px; height:380px; right:-190px; bottom:-240px; z-index:-1;
+  background:repeating-radial-gradient(ellipse at 42% 31%,transparent 0 17px,#8dbdb4 18px 19px,transparent 20px 34px);
+  opacity:.45; border-radius:50%;
+}
+.portfolio-academic-shell .portfolio-academic-header h1 {
+  font-size:clamp(2rem,4vw,2.8rem); letter-spacing:-.04em;
+}
+.portfolio-academic-shell .portfolio-academic-intro {
+  margin-top:12px; max-width:620px; color:var(--p-muted,#526b67); font-size:.96rem;
+}
+.portfolio-academic-topics {
+  display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px;
+  max-width:260px; flex-shrink:0;
+}
+.portfolio-academic-topics span {
+  color:var(--p-teal,#286d64); border:1px solid #b8d5cd;
+  background:var(--p-bg,#f7faf9); border-radius:99px; padding:5px 12px;
+  font-size:.74rem; font-weight:600; white-space:nowrap;
+}
+.portfolio-academic-shell section { scroll-margin-top:24px; }
+.portfolio-academic-shell .portfolio-academic-nav { padding-inline:4px; }
+.portfolio-academic-shell .portfolio-feature.portfolio-academic-thesis {
+  min-height:0; padding:26px; border-left:4px solid var(--p-teal,#286d64);
+}
+.portfolio-academic-thesis h3 { font-size:clamp(1.1rem,2vw,1.35rem); }
+.portfolio-academic-shell .portfolio-academic-subheading {
+  margin:22px 0 12px; color:var(--p-teal,#286d64); font-size:1.04rem;
+}
+.portfolio-publications { display:grid; gap:12px; }
+.portfolio-publication {
+  display:grid; grid-template-columns:145px minmax(0,1fr); gap:22px; background:white;
+  border:1px solid var(--p-border,#d5e4df); border-radius:12px; padding:22px;
+}
+.portfolio-pub-date { color:var(--p-teal,#286d64); font-weight:700; font-size:.84rem; padding-top:2px; }
+.portfolio-academic-shell .portfolio-pub-body h4,
+.portfolio-academic-shell .portfolio-talk-timeline h4 {
+  font:650 1.03rem/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  letter-spacing:-.015em; margin:0; color:var(--p-ink,#193c3a);
+}
+.portfolio-academic-shell .portfolio-pub-authors,
+.portfolio-academic-shell .portfolio-pub-venue {
+  font-size:.83rem; color:var(--p-muted,#526b67); margin-top:6px;
+}
+.portfolio-academic-shell .portfolio-pub-venue { color:var(--p-teal,#286d64); }
+.portfolio-academic-shell .portfolio-doc-links {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:12px;
+}
+.portfolio-academic-shell a.portfolio-doc-link {
+  display:inline-flex; align-items:center; border:1px solid var(--p-border,#d5e4df);
+  border-radius:5px; background:#edf5f2; color:var(--p-teal,#286d64); padding:4px 11px;
+  font-size:.78rem; font-weight:650; text-decoration:none; min-height:34px;
+}
+.portfolio-academic-shell a.portfolio-doc-link:hover { background:#d3e6e1; }
+.portfolio-talk-year { display:grid; grid-template-columns:90px minmax(0,1fr); gap:24px; margin-top:28px; }
+.portfolio-academic-shell .portfolio-talk-year > h3 {
+  color:var(--p-teal,#286d64); font-size:1.25rem; padding-top:15px;
+}
+.portfolio-academic-shell .portfolio-talk-timeline { margin-top:0; }
+.portfolio-talk-timeline .portfolio-timeline-item { grid-template-columns:104px minmax(0,1fr); }
+.portfolio-talk-timeline .portfolio-timeline-content { padding-bottom:22px; }
+.portfolio-talk-timeline .portfolio-doc-links { margin-top:10px; }
+.portfolio-talk-title { color:var(--p-ink,#193c3a); }
+.portfolio-course-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.portfolio-course-card {
+  background:white; border:1px solid var(--p-border,#d5e4df); border-radius:12px;
+  display:flex; flex-direction:column; align-items:flex-start; gap:14px; padding:24px; min-height:230px;
+}
+.portfolio-course-card .portfolio-motif { height:82px; }
+.portfolio-course-card .portfolio-motif.motif-grid {
+  background-color:#e4efed;
+  background-image:linear-gradient(to right,#a8cfc4 1px,transparent 1px),linear-gradient(to bottom,#a8cfc4 1px,transparent 1px),radial-gradient(ellipse at 65% 45%,#8cbdb5,transparent 60%);
+  background-size:18px 18px,18px 18px,100% 100%;
+}
+.portfolio-course-card h3 a { color:var(--p-ink,#193c3a); text-decoration:none; }
+.portfolio-course-card h3 a:hover { color:var(--p-teal,#286d64); text-decoration:underline; }
+.portfolio-course-card p { color:var(--p-muted,#526b67); font-size:.86rem; }
+.portfolio-course-card .portfolio-button { margin-top:auto; }
+.portfolio-academic-shell > .portfolio-back { margin-top:40px; }
+@media(max-width:850px) {
+  .portfolio-academic-shell .portfolio-academic-header { flex-direction:column; align-items:flex-start; gap:20px; padding:28px; }
+  .portfolio-academic-topics { max-width:none; justify-content:flex-start; }
+  .portfolio-talk-year { grid-template-columns:1fr; gap:8px; }
+  .portfolio-academic-shell .portfolio-talk-year > h3 { padding-top:0; }
+}
+@media(max-width:600px) {
+  .portfolio-academic-shell .portfolio-academic-header { padding:24px; }
+  .portfolio-publication { grid-template-columns:1fr; gap:8px; padding:18px; }
+  .portfolio-talk-timeline .portfolio-timeline-item { grid-template-columns:1fr; }
+  .portfolio-course-grid { grid-template-columns:1fr; }
+  .portfolio-course-card { padding:18px; }
+  .portfolio-academic-shell .portfolio-feature.portfolio-academic-thesis { padding:20px; }
+}
+@media print {
+ .portfolio-academic-topics,.portfolio-academic-nav,.portfolio-academic-shell .portfolio-doc-links { display:none!important; }
+ .portfolio-publication,.portfolio-course-card { break-inside:avoid; }
+}
