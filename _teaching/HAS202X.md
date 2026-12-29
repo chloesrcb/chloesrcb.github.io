@@ -1,15 +1,25 @@
 ---
-title: HAS202X - Linear Algebra (2022-2023)
+title: Linear Algebra (2023)
+layout: portfolio-course
+lang: en
+author_profile: false
+permalink: /teaching/HAS202X/
+translation_url: /fr/teaching/HAS202X/
+teaching_order: 7
+teaching_hours: 27
+teaching_year: '2023'
 ---
 
-# 2022-2023
+First-year undergraduate programme in Physics, Chemistry and Engineering Sciences (PCSI), University of Montpellier, France.
 
-Undergraduate course (in French) in the first year of the degree in **Physics, Chemistry and Engineering Sciences** at the **University of Montpellier**.
-This essentially comes down to the basic knowledge required in linear algebra:
-- Vector Space,
-- Matrix Reduction,
-- Determinant,
-- Gauss-Jordan elimination,
-- Change of basis,
-- Linear application,
-- Matrix diagonalization and trigonalization.
+## Course content
+
+- Systems of linear equations
+- Vector spaces and matrices
+- Linear maps
+- Diagonalisation and change of basis
+
+## Teaching responsibilities
+
+- Tutorial sessions
+- Exam marking

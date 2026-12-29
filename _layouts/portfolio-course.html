@@ -1,21 +1,27 @@
 ---
 layout: default
 ---
-
+{% assign course_lang = page.lang | default: 'en' %}
+{% if course_lang == 'fr' %}
+  {% assign teaching_path = '/fr/teaching/' %}
+  {% assign back_label = 'Retour aux enseignements' %}
+  {% assign hours_label = 'heures d’enseignement' %}
+{% else %}
+  {% assign teaching_path = '/teaching/' %}
+  {% assign back_label = 'Back to Teaching' %}
+  {% assign hours_label = 'teaching hours' %}
+{% endif %}
 <main id="main" class="portfolio-shell">
-
   <div class="portfolio-course-back">
-    <a href="{{ '/teaching/' | relative_url }}">
-      ← Back to Teaching
-    </a>
+    <a href="{{ teaching_path | relative_url }}">← {{ back_label }}</a>
   </div>
-
   <header class="portfolio-academic-header">
-    <h1>{{ page.title }}</h1>
+    <div>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.teaching_hours %}<p class="portfolio-academic-intro">{{ page.teaching_hours }} {{ hours_label }}</p>{% endif %}
+    </div>
   </header>
-
   <article class="portfolio-section portfolio-course-body">
     {{ content }}
   </article>
-
 </main>

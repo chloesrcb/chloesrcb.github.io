@@ -1,12 +1,23 @@
 ---
-title: Probability, Modeling and Statistics (2023)
+title: Probability, Modelling and Statistics (2024)
+layout: portfolio-course
+lang: en
+author_profile: false
+permalink: /teaching/Proba_DO3/
+translation_url: /fr/teaching/Proba_DO3/
+teaching_order: 5
+teaching_hours: 19
+teaching_year: '2024'
 ---
 
-# 2023 
+Third year of the engineering programme, Software Development and Operations specialisation, Polytech Montpellier, France.
 
-Undergraduate course and exercises (in French) in the third year of the engineering program at **Polytech Montpellier** in the **IT Development and Operations specialisation** (DO3).
-This essentially comes down to the basic knowledge required in probability and statistics.
+## Course content
 
-Details:
-- Discrete and continuous random variables, conditional probabilities.
-- Courses, exercises, exam writing and marking.
+- Conditional probability
+- Discrete and continuous random variables
+
+## Teaching responsibilities
+
+- Lectures and tutorial sessions
+- Exam design and marking

@@ -1,15 +1,26 @@
 ---
-title: Modeling and Statistics (2022-2024)
+title: Modelling and Statistics (2022–2025)
+layout: portfolio-course
+lang: en
+author_profile: false
+permalink: /teaching/ModStat_IG3/
+translation_url: /fr/teaching/ModStat_IG3/
+teaching_order: 4
+teaching_hours: 101
+teaching_year: 2022–2025
 ---
 
-# 2022-2023
+Third year of the engineering programme, IT and Management specialisation (IG3), Polytech Montpellier, France.
 
-Undergraduate course and exercises (in French) in the third year of the engineering program at **Polytech Montpellier** in the **IT and management specialisation** (IG3). This essentially comes down to the basic knowledge required in probability and statistics.
+## Course content
 
-Details:
-- Descriptive statistics, discrete and continuous random variables, conditional probabilities, random vectors and independence.
-- Courses, exercises, exam writing and marking.
+- Descriptive statistics
+- Conditional probability
+- Discrete and continuous random variables
+- Random vectors and independence
+- Statistical computing in R
 
-# 2023-2024
+## Teaching responsibilities
 
-Same course with `R` coding practice.
+- Lectures, tutorial sessions and practical sessions in R
+- Exam design and marking

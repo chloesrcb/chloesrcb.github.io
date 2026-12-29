@@ -1,0 +1,19 @@
+{% assign other_url = page.translation_url %}
+{% if other_url %}
+  {% assign translated_page = site.pages | where: 'url', other_url | first %}
+  {% unless translated_page %}
+    {% assign translated_page = site.teaching | where: 'url', other_url | first %}
+  {% endunless %}
+  {% if translated_page %}
+    {% assign current_lang = page.lang | default: 'en' %}
+    <nav class="portfolio-language-switch" aria-label="Language / Langue">
+      {% if current_lang == 'fr' %}
+        <a lang="en" hreflang="en" href="{{ other_url | relative_url }}">EN</a>
+        <span lang="fr" aria-current="page">FR</span>
+      {% else %}
+        <span lang="en" aria-current="page">EN</span>
+        <a lang="fr" hreflang="fr" href="{{ other_url | relative_url }}">FR</a>
+      {% endif %}
+    </nav>
+  {% endif %}
+{% endif %}

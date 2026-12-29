@@ -1,14 +1,27 @@
 ---
-title: "Multidimensional Data Analysis (2023)"
+title: Multidimensional Data Analysis (2023)
+layout: portfolio-course
+lang: en
+author_profile: false
+permalink: /teaching/DataViz_IG4/
+translation_url: /fr/teaching/DataViz_IG4/
+teaching_order: 6
+teaching_hours: 12
+teaching_year: '2023'
 ---
 
-Undergraduate course and practical sessions (in French) in the third year of the engineering program at **Polytech Montpellier**, in the **IT and Management specialisation (IG4)**.
+Fourth year of the engineering programme, IT and Management specialisation (IG4), Polytech Montpellier, France.
 
 ## Course content
 
 - Statistics and linear regression
-- Data visualization
-- Practical exercises in R using ggplot2 and Shiny
+- Data visualisation
+- Statistical computing in R with ggplot2 and Shiny
+
+## Teaching responsibilities
+
+- Online teaching materials
+- Practical sessions
 
 ## Course materials
 

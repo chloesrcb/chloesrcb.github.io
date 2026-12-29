@@ -1,0 +1,24 @@
+/* Language selector, shown only when a translated page exists. */
+.portfolio-language-switch {
+  width: min(var(--p-width, 1130px), calc(100% - var(--p-gutter, 64px)));
+  margin: 20px auto 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+  font: 600 0.8rem/1.5 var(--p-font, system-ui, sans-serif);
+}
+.portfolio-language-switch a, .portfolio-language-switch span {
+  padding: 5px 12px;
+  border: 1px solid var(--p-border, #d5e4df);
+  border-radius: 6px;
+  color: var(--p-teal, #286d64);
+  text-decoration: none;
+}
+.portfolio-language-switch span[aria-current="page"] {
+  background: var(--p-teal, #286d64);
+  color: white;
+  border-color: var(--p-teal, #286d64);
+}
+.portfolio-language-switch a:hover {
+  background: var(--p-light, #e4efed);
+}
