@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Chloe SC"
+title: "Home"
 description: "Chloe Serre-Combe — researcher in statistics, extreme value theory, spatial statistics and climate science."
 classes: portfolio-home
 author_profile: false
@@ -15,7 +15,7 @@ author_profile: false
       <h1 id="portfolio-title">Chloe<br class="portfolio-title-break"> Serre-Combe</h1>
       <p class="portfolio-role">PhD in Statistics · ATER</p>
       <p class="portfolio-institutions">University of Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
-      <p class="portfolio-summary">>Extreme value theory · Geostatistics · Climate science</p>
+      <p class="portfolio-summary">Extreme value theory · Geostatistics · Climate science</p>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/cv/' | relative_url }}">View my CV</a>
@@ -28,9 +28,6 @@ author_profile: false
       </div>
     </div>
   </section>
-  <section class="portfolio-section" aria-labelledby="interests">
-  <h2 id="interests">Research interests</h2>
-</section>
   <section class="portfolio-section" aria-labelledby="featured">
     <div class="portfolio-section-head"><h2 id="featured">Research</h2><a href="{{ '/research/' | relative_url }}">All publications &amp; talks →</a></div>
     <div class="portfolio-feature-grid">
