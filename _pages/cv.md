@@ -14,7 +14,7 @@ author_profile: false
       <p class="portfolio-role">Chloe Serre-Combe</p>
       <h1>Curriculum vitae</h1>
       <p>PhD in Statistics · Temporary Lecturer and Researcher (ATER)</p>
-      <p class="portfolio-institutions">University of Montpellier · IMAG · Inria</p>
+      <p class="portfolio-institutions">University of Montpellier · IMAG · Inria / LEMON</p>
     </div>
     <div class="portfolio-downloads">
       <a class="portfolio-button portfolio-button--primary" href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">CV in English (PDF) ↓</a>
