@@ -113,7 +113,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
 .portfolio-hero::after, .portfolio-academic-header::after {
   content: ""; position: absolute; z-index: -1; opacity: .5;
   border-radius: 46%;
-  background: repeating-radial-gradient(ellipse at 42% 31%, transparent 0 17px, #8dbdb4 18px 19px, transparent 20px 34px);
 }
 .portfolio-hero::after { width: 440px; height: 440px; right: -200px; bottom: -220px; transform: rotate(25deg); }
 .portfolio-academic-header::after { width: 380px; height: 380px; right: -190px; bottom: -240px; }
