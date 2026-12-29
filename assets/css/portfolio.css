@@ -148,7 +148,19 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
 .portfolio-shell .portfolio-summary { margin-top: 20px; max-width: 610px; font-size: 1rem; }
 .portfolio-actions { margin-top: 24px; }
 .portfolio-socials { margin-top: 22px; gap: 20px; font-size: .8rem; }
-.portfolio-socials a { color: var(--p-muted); }
+.portfolio-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--p-muted);
+  text-decoration: none;
+}
+.portfolio-socials a i {
+  font-size: 1.1rem;
+}
+.portfolio-socials a:hover {
+  color: var(--p-teal);
+}
 .portfolio-interest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin-top: 18px; }
 .portfolio-interest { text-align: center; padding: 20px; }
 .portfolio-interest h3 { margin: 0; font-size: 1rem; color: var(--p-teal); }
