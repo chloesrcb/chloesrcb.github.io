@@ -298,3 +298,42 @@ a:focus-visible, button:focus-visible { outline:3px solid #bd771e; outline-offse
   font-weight: 900;
   content: "\f15c";
 }
+
+.portfolio-interest-grid {
+  margin-top: 18px;
+}
+
+.portfolio-interest {
+  text-align: center;
+  padding: 20px;
+}
+
+.portfolio-interest h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #286d64;
+}
+
+
+.portfolio-research .portfolio-academic-subheading {
+  font-size: 1.15rem;
+  font-weight: 650;
+  padding: 14px 20px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+/* Preprints */
+.portfolio-research #preprint {
+  background: #286d64;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Conference proceedings */
+.portfolio-research #in-proceedings-of-conferences {
+  background: #e4efed;
+  color: #193c3a;
+  border-left: 4px solid #286d64;
+  margin-top: 40px;
+}
