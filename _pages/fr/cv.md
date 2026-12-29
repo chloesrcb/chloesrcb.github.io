@@ -14,12 +14,12 @@ author_profile: false
       <p class="portfolio-role">Chloé Serre-Combe</p>
       <h1>Curriculum vitae</h1>
       <p>Docteure en statistique · Attachée temporaire d’enseignement et de recherche (ATER)</p>
-      <p class="portfolio-institutions">Université de Montpellier · IMAG · Inria</p>
+      <p class="portfolio-institutions">Université de Montpellier · IMAG · Inria / LEMON</p>
     </div>
     <div class="portfolio-downloads">
       <a class="portfolio-button portfolio-button--primary" href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">CV en anglais (PDF) ↓</a>
       <a class="portfolio-button portfolio-button--outline" href="{{ '/_data/resume/resume_fr.pdf' | relative_url }}">CV en français (PDF) ↓</a>
-      <small>Dernière mise à jour des PDF : septembre 2026</small>
+      <small>Dernière m.à.j. : sept. 2026</small>
     </div>
   </header>
   <nav class="portfolio-cv-nav" aria-label="Rubriques du CV"><a href="#current-position">Poste actuel</a><a href="#academic-background">Formation</a><a href="#internships">Recherche et stages</a></nav>
