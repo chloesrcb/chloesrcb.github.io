@@ -22,7 +22,7 @@ github_username: chloesrcb
 github: [metadata]
 search: true
 baseurl: ""
-url: "https://chloesrcb.github.io/"
+url: "https://chloesrcb.github.io"
 logo: "_data/images/rain_cloud.png"
 
 # Build settings
