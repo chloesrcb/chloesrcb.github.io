@@ -20,7 +20,7 @@ Quatrième année d’école d’ingénieur, spécialité Informatique et Gestio
 
 ## Activités d’enseignement
 
-- Cours en ligne
+- Support de cours en ligne
 - Travaux pratiques
 
 ## Supports de cours
