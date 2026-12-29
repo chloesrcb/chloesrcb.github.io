@@ -15,7 +15,7 @@ author_profile: false
       <h1 id="portfolio-title">Chloe<br class="portfolio-title-break"> Serre-Combe</h1>
       <p class="portfolio-role">PhD in Statistics · ATER</p>
       <p class="portfolio-institutions">University of Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
-      <p class="portfolio-summary">I am currently a Temporary Lecturer and Researcher (ATER) at the University of Montpellier. My research focuses on statistical modelling of high-resolution precipitation, with particular emphasis on extreme events and spatio-temporal dependence.</p>
+      <p class="portfolio-summary">My research focuses on statistical modelling of high-resolution precipitation, with particular emphasis on extreme events and spatio-temporal dependence.</p>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/cv/' | relative_url }}">View my CV</a>
@@ -44,7 +44,7 @@ author_profile: false
   </div>
 </section>
   <section class="portfolio-section" aria-labelledby="featured">
-    <div class="portfolio-section-head"><h2 id="featured">Featured research</h2><a href="{{ '/research/' | relative_url }}">All publications &amp; talks →</a></div>
+    <div class="portfolio-section-head"><h2 id="featured">Research</h2><a href="{{ '/research/' | relative_url }}">All publications &amp; talks →</a></div>
     <div class="portfolio-feature-grid">
       <article class="portfolio-feature portfolio-feature--thesis">
         <div class="portfolio-feature-meta">2026 · PhD thesis</div>
@@ -62,6 +62,6 @@ author_profile: false
   </section>
   <section class="portfolio-section portfolio-about" aria-labelledby="about">
     <div><h2 id="about">About me</h2><p>I am a Temporary Lecturer and Researcher (ATER) at the University of Montpellier, based at IMAG and Inria Montpellier, where I am a member of the <a href="https://team.inria.fr/lemon/">LEMON team</a>. I obtained my PhD in Statistics in September 2026, supervised by <a href="https://imag.umontpellier.fr/~toulemonde/index.html">Gwladys Toulemonde</a>, <a href="https://biosp.mathnum.inrae.fr/homepage-thomas-opitz">Thomas Opitz</a> and <a href="https://sites.google.com/view/nicolasmeyer/accueil">Nicolas Meyer</a>.</p></div>
-    <div class="portfolio-about-aside"><h3>Teaching</h3><p>Courses and teaching materials.</p><a class="portfolio-text-link" href="{{ '/teaching/' | relative_url }}">View teaching →</a><h3>Curriculum vitae</h3><div class="portfolio-inline-links"><a href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">English PDF ↓</a><a href="{{ '/_data/resume/resume_fr.pdf' | relative_url }}">French PDF ↓</a></div></div>
+    <div class="portfolio-about-aside"><h3>Teaching</h3><p>List of courses.</p><a class="portfolio-text-link" href="{{ '/teaching/' | relative_url }}">View teaching →</a><h3>Curriculum vitae</h3><div class="portfolio-inline-links"><a href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">English PDF ↓</a><a href="{{ '/_data/resume/resume_fr.pdf' | relative_url }}">French PDF ↓</a></div></div>
   </section>
 </main>
