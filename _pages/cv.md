@@ -2,6 +2,8 @@
 layout: default
 title: "Curriculum Vitae"
 permalink: /cv/
+lang: en
+translation_url: /fr/cv/
 description: "Academic background, current position, and research experience of Chloe Serre-Combe."
 classes: portfolio-cv
 author_profile: false

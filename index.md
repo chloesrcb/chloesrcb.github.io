@@ -4,6 +4,8 @@ title: "Home"
 description: "Chloe Serre-Combe — researcher in statistics, extreme value theory, spatial statistics and climate science."
 classes: portfolio-home
 author_profile: false
+lang: en
+translation_url: /fr/
 ---
 <main id="main" class="portfolio-shell">
   <section class="portfolio-hero" aria-labelledby="portfolio-title">

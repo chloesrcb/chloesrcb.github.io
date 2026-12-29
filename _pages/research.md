@@ -2,6 +2,8 @@
 layout: default
 title: Research
 permalink: /research/
+lang: en
+translation_url: /fr/research/
 description: Research on high-resolution precipitation, extreme value theory and spatio-temporal statistics.
 classes:
 - portfolio-academic
