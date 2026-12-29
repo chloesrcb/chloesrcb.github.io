@@ -24,10 +24,18 @@ description: Chloé Serre-Combe — recherche en statistique, géostatistique et
         <a class="portfolio-button portfolio-button--outline" href="{{ '/fr/cv/' | relative_url }}">Mon CV</a>
       </div>
       <div class="portfolio-socials">
-        <a href="mailto:chloe.serre-combe@umontpellier.fr">Email</a>
-        <a href="https://github.com/chloesrcb">GitHub</a>
-        <a href="https://gitlab.com/cserre-combe">GitLab</a>
-        <a href="https://fr.linkedin.com/in/chloe-serre-combe-886647185">LinkedIn</a>
+        <a href="mailto:chloe.serre-combe@umontpellier.fr">
+          <i class="fas fa-envelope" aria-hidden="true"></i> Email
+        </a>
+        <a href="https://github.com/chloesrcb">
+          <i class="fab fa-github" aria-hidden="true"></i> GitHub
+        </a>
+        <a href="https://gitlab.com/cserre-combe">
+          <i class="fab fa-gitlab" aria-hidden="true"></i> GitLab
+        </a>
+        <a href="https://fr.linkedin.com/in/chloe-serre-combe-886647185">
+          <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+        </a>
       </div>
     </div>
   </section>
@@ -50,6 +58,6 @@ description: Chloé Serre-Combe — recherche en statistique, géostatistique et
   </section>
   <section class="portfolio-section portfolio-about" aria-labelledby="about">
     <div><h2 id="about">À propos</h2><p>Je suis attachée temporaire d’enseignement et de recherche (ATER) à l’Université de Montpellier, au sein de l’IMAG et d’Inria Montpellier, où je fais partie de l’équipe <a href="https://team.inria.fr/lemon/">LEMON</a>. J’ai obtenu mon doctorat en statistique en septembre 2026, sous la direction de <a href="https://imag.umontpellier.fr/~toulemonde/index.html">Gwladys Toulemonde</a>, <a href="https://biosp.mathnum.inrae.fr/homepage-thomas-opitz">Thomas Opitz</a> et <a href="https://sites.google.com/view/nicolasmeyer/accueil">Nicolas Meyer</a>.</p></div>
-    <div class="portfolio-about-aside"><h3>Enseignements</h3><p>Cours et supports pédagogiques.</p><a class="portfolio-text-link" href="{{ '/fr/teaching/' | relative_url }}">Voir les enseignements →</a><h3>Curriculum vitae</h3><div class="portfolio-inline-links"><a href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">PDF anglais ↓</a><a href="{{ '/_data/resume/resume_fr.pdf' | relative_url }}">PDF français ↓</a></div></div>
+    <div class="portfolio-about-aside"><h3>Enseignements</h3><p>Liste des cours.</p><a class="portfolio-text-link" href="{{ '/fr/teaching/' | relative_url }}">Voir les enseignements →</a><h3>Curriculum vitae</h3><div class="portfolio-inline-links"><a href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">PDF anglais ↓</a><a href="{{ '/_data/resume/resume_fr.pdf' | relative_url }}">PDF français ↓</a></div></div>
   </section>
 </main>

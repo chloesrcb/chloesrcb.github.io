@@ -110,7 +110,7 @@ talks:
   event_url: https://swgen2025.sciencesconf.org/
 - year: '2025'
   date: June
-  event: Journées de Statistique
+  event: Journées de Statistique (JDS)
   title: Spatio-temporal modeling of urban extreme rainfall events at high resolution
   venue: Université Saint-Charles · Marseille, France
   links:
@@ -175,7 +175,7 @@ talks:
   event_url: https://jds2024.sciencesconf.org/
 - year: '2024'
   date: May
-  event: Journées de Statistique
+  event: Journées de Statistique (JDS)
   title: Modeling moderate and extreme urban rainfall at high spatio-temporal resolution
   venue: Bordeaux, France
   links:
@@ -184,7 +184,7 @@ talks:
   event_url: https://jds2024.sciencesconf.org/
 - year: '2024'
   date: April
-  event: Rencontres des Jeunes Statisticiens
+  event: Rencontres des Jeunes Statisticiens (RJS)
   title: Modeling moderate and extreme urban rainfall at high spatio-temporal resolution
   venue: Porquerolles, France
   links:
@@ -202,7 +202,7 @@ talks:
   event_url: https://anr.fr/Projet-ANR-21-CE04-0021
 - year: '2023'
   date: July
-  event: Journées de Statistique
+  event: Journées de Statistique (JDS)
   title: Modélisation statistique de précipitations urbaines à fine échelle spatio-temporelle
   venue: Université libre de Bruxelles · Belgium
   links:
