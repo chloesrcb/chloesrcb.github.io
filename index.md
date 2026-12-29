@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Chloe Serre-Combe"
+title: "Chloe SC"
 description: "Chloe Serre-Combe — researcher in statistics, extreme value theory, spatial statistics and climate science."
 classes: portfolio-home
 author_profile: false
@@ -17,7 +17,7 @@ author_profile: false
       <p class="portfolio-institutions">University of Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
       <p class="portfolio-summary">I am currently a Temporary Lecturer and Researcher (ATER) at the University of Montpellier. My research focuses on statistical modelling of high-resolution precipitation, with particular emphasis on extreme events and spatio-temporal dependence.</p>
       <div class="portfolio-actions">
-        <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
+        <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/cv/' | relative_url }}">View my CV</a>
       </div>
       <div class="portfolio-socials">
@@ -29,22 +29,20 @@ author_profile: false
     </div>
   </section>
   <section class="portfolio-section" aria-labelledby="interests">
-    <div class="portfolio-section-head"><h2 id="interests">Research interests</h2></div>
-    <div class="portfolio-interest-grid">
-      <article class="portfolio-interest">
-        <div class="portfolio-motif motif-extremes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <h3>Extreme value theory</h3><p>Statistical modelling of rare, high-impact events.</p>
-      </article>
-      <article class="portfolio-interest">
-        <div class="portfolio-motif motif-spatial" aria-hidden="true"></div>
-        <h3>Spatial statistics</h3><p>Dependence, geostatistics and spatio-temporal modelling.</p>
-      </article>
-      <article class="portfolio-interest">
-        <div class="portfolio-motif motif-climate" aria-hidden="true"></div>
-        <h3>Climate science</h3><p>Precipitation, meteorology and statistical downscaling.</p>
-      </article>
-    </div>
-  </section>
+  <h2 id="interests">Research interests</h2>
+
+  <div class="portfolio-interest-grid">
+    <article class="portfolio-interest">
+      <h3>Extreme value theory</h3>
+    </article>
+    <article class="portfolio-interest">
+      <h3>Spatial statistics</h3>
+    </article>
+    <article class="portfolio-interest">
+      <h3>Climate science</h3>
+    </article>
+  </div>
+</section>
   <section class="portfolio-section" aria-labelledby="featured">
     <div class="portfolio-section-head"><h2 id="featured">Featured research</h2><a href="{{ '/research/' | relative_url }}">All publications &amp; talks →</a></div>
     <div class="portfolio-feature-grid">
