@@ -234,30 +234,46 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bd771e; outline-offs
 .portfolio-talk-timeline .portfolio-timeline-content { padding-bottom: 22px; }
 .portfolio-talk-timeline .portfolio-doc-links { margin-top: 10px; }
 .portfolio-talk-title { color: var(--p-ink); }
+/* 8. Teaching: course list */
 
-/* 8. Teaching: course cards and their decorative motifs */
-.portfolio-course-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.portfolio-course-card {
-  display: flex; flex-direction: column; align-items: flex-start; gap: 14px;
-  padding: 24px; min-height: 230px;
+.portfolio-course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: var(--p-white);
+  border: 1px solid var(--p-border);
+  border-radius: var(--p-card-radius);
+  overflow: hidden;
 }
-.portfolio-course-card h3 a { color: var(--p-ink); text-decoration: none; }
-.portfolio-course-card h3 a:hover { color: var(--p-teal); text-decoration: underline; }
-.portfolio-course-card p { color: var(--p-muted); font-size: .86rem; }
-.portfolio-course-card .portfolio-button { margin-top: auto; }
-.portfolio-motif { height: 82px; width: 100%; background: #edf5f2; border-radius: 7px; overflow: hidden; position: relative; }
-.motif-extremes { display: flex; align-items: flex-end; padding: 10px 12px; gap: 5%; }
-.motif-extremes i { flex: 1; height: 20%; background: #83b7ad; border-radius: 2px 2px 0 0; }
-.motif-extremes i:nth-child(2n) { height: 34%; }
-.motif-extremes i:nth-child(3n) { height: 47%; }
-.motif-extremes i:nth-child(5n) { height: 78%; background: var(--p-teal); }
-.motif-extremes i:nth-child(11) { height: 100%; background: var(--p-ink); }
-.motif-spatial { background: repeating-radial-gradient(ellipse at 28% 80%, #e0efea 0 8px, #a8cfc4 9px 10px, #e6f1ee 11px 18px); }
-.motif-climate { background: radial-gradient(ellipse at 22% 30%, #63998d 0%, transparent 42%), radial-gradient(ellipse at 75% 72%, #35766c 0%, transparent 36%), linear-gradient(125deg,#d9eee8,#bddbd4); }
-.motif-grid {
-  background-color: var(--p-light);
-  background-image: linear-gradient(to right,#a8cfc4 1px,transparent 1px), linear-gradient(to bottom,#a8cfc4 1px,transparent 1px), radial-gradient(ellipse at 65% 45%,#8cbdb5,transparent 60%);
-  background-size: 18px 18px, 18px 18px, 100% 100%;
+
+.portfolio-course-list li {
+  margin: 0;
+}
+
+.portfolio-course-list li + li {
+  border-top: 1px solid var(--p-border);
+}
+
+.portfolio-shell .portfolio-course-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+  color: var(--p-ink);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.portfolio-shell .portfolio-course-list a:hover {
+  background: var(--p-light);
+  color: var(--p-teal);
+}
+
+.portfolio-course-list a span:last-child {
+  color: var(--p-teal);
+  flex-shrink: 0;
 }
 
 /* 9. Responsive: one block per breakpoint */

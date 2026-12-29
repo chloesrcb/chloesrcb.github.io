@@ -12,7 +12,7 @@ author_profile: false
       <span class="portfolio-affiliation">Montpellier, France</span>
     </div>
     <div class="portfolio-intro">
-      <h1 id="portfolio-title">Chloe<br class="portfolio-title-break"> Serre-Combe</h1>
+      <h1 id="portfolio-title">Chloé<br class="portfolio-title-break"> Serre-Combe</h1>
       <p class="portfolio-role">PhD in Statistics · ATER</p>
       <p class="portfolio-institutions">University of Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
       <p class="portfolio-summary">Extreme value theory · Geostatistics · Climate science</p>
