@@ -235,7 +235,7 @@ talks:
       <p class="portfolio-academic-intro">Statistical modelling of high-resolution precipitation, extremes and spatio-temporal dependence.</p>
     </div>
     <div class="portfolio-academic-topics" aria-label="Research interests">
-      <span>Extreme value theory - </span><span>Geostatistics - </span><span>Climate science</span>
+      <span>Extreme value theory</span><span>Geostatistics</span><span>Climate science</span>
     </div>
   </header>
   <nav class="portfolio-cv-nav portfolio-academic-nav" aria-label="On this page">
