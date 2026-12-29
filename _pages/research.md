@@ -1,11 +1,12 @@
 ---
 title: "Research"
 permalink: /research/
-author_profile: true
+layout: single
+author_profile: false
 header:
-  overlay_color: "#4bafa2"
-  overlay_filter: "0.1"
-classes: wide
+  overlay_color: "#e4efed"
+  overlay_filter: 0
+classes: [wide, portfolio-research]
 ---
 
 

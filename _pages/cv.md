@@ -24,7 +24,7 @@ author_profile: false
   <section class="portfolio-section" id="current-position" aria-labelledby="position-heading">
     <h2 id="position-heading">Current position</h2>
     <div class="portfolio-timeline">
-      <article class="portfolio-timeline-item"><div class="portfolio-years">2025–2027</div><div class="portfolio-timeline-content"><h3>Temporary Lecturer and Researcher (ATER)</h3><p>University of Montpellier, France</p><a class="portfolio-text-link" href="{{ '/teachings/' | relative_url }}">Teaching activities →</a></div></article>
+      <article class="portfolio-timeline-item"><div class="portfolio-years">2025–2027</div><div class="portfolio-timeline-content"><h3>Temporary Lecturer and Researcher (ATER)</h3><p>University of Montpellier, France</p><a class="portfolio-text-link" href="{{ '/teaching/' | relative_url }}">Teaching activities →</a></div></article>
     </div>
   </section>
   <section class="portfolio-section" id="academic-background" aria-labelledby="education-heading">

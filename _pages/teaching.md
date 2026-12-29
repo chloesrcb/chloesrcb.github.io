@@ -1,13 +1,11 @@
 ---
-title: ""
+title: "Teaching"
 layout: collection
 permalink: /teaching/
 collection: teaching
-classes: wide
+author_profile: false
+classes: [wide, portfolio-teaching]
 header:
-  overlay_color: "#4bafa2"
-  overlay_filter: "0.1"
+  overlay_color: "#e4efed"
+  overlay_filter: 0
 ---
-
-<!-- List of courses -->
-
