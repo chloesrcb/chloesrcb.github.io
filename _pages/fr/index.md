@@ -6,7 +6,7 @@ lang: fr
 translation_url: /
 classes: portfolio-home
 author_profile: false
-description: Chloé Serre-Combe — recherche en statistique, géostatistique et sciences du climat.
+description: Chloé Serre-Combe — recherche en statistique, géostatistique et hydrométéorologie.
 ---
 <main id="main" class="portfolio-shell">
   <section class="portfolio-hero" aria-labelledby="portfolio-title">
@@ -18,7 +18,7 @@ description: Chloé Serre-Combe — recherche en statistique, géostatistique et
       <h1 id="portfolio-title">Chloé Serre-Combe</h1>
       <p class="portfolio-role">Docteure en statistique · ATER</p>
       <p class="portfolio-institutions">Université de Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
-      <p class="portfolio-summary">Théorie des valeurs extrêmes · Géostatistique · Sciences du climat</p>
+      <p class="portfolio-summary">Théorie des valeurs extrêmes · Géostatistique · Hydrométéorologie</p>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/fr/research/' | relative_url }}">Mes recherches →</a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/fr/cv/' | relative_url }}">Mon CV</a>

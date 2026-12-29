@@ -20,7 +20,7 @@ author_profile: false
       <p class="portfolio-academic-intro">Modélisation statistique des précipitations à haute résolution, des extrêmes et de la dépendance spatio-temporelle.</p>
     </div>
     <div class="portfolio-academic-topics" aria-label="Thèmes de recherche">
-      <span>Théorie des valeurs extrêmes</span><span>Géostatistique</span><span>Sciences du climat</span>
+      <span>Théorie des valeurs extrêmes</span><span>Géostatistique</span><span>Hydrométéorologie</span>
     </div>
   </header>
   <nav class="portfolio-cv-nav portfolio-academic-nav" aria-label="Sur cette page">
