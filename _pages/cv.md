@@ -19,7 +19,7 @@ author_profile: false
     <div class="portfolio-downloads">
       <a class="portfolio-button portfolio-button--primary" href="{{ '/_data/resume/resume_eng.pdf' | relative_url }}">CV in English (PDF) ↓</a>
       <a class="portfolio-button portfolio-button--outline" href="{{ '/_data/resume/resume_fr.pdf' | relative_url }}">CV in French (PDF) ↓</a>
-      <small>Last update: Sept. 2026</small>
+      <small>Last update: Dec. 2026</small>
     </div>
   </header>
   <nav class="portfolio-cv-nav" aria-label="CV sections"><a href="#current-position">Current position</a><a href="#academic-background">Education</a><a href="#internships">Research &amp; internships</a></nav>
