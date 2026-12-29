@@ -22,11 +22,19 @@ translation_url: /fr/
         <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/cv/' | relative_url }}">View my CV</a>
       </div>
-      <div class="portfolio-socials">
-        <a href="mailto:chloe.serre-combe@umontpellier.fr">Email</a>
-        <a href="https://github.com/chloesrcb">GitHub</a>
-        <a href="https://gitlab.com/cserre-combe">GitLab</a>
-        <a href="https://fr.linkedin.com/in/chloe-serre-combe-886647185">LinkedIn</a>
+       <div class="portfolio-socials">
+        <a href="mailto:chloe.serre-combe@umontpellier.fr">
+          <i class="fas fa-envelope" aria-hidden="true"></i> Email
+        </a>
+        <a href="https://github.com/chloesrcb">
+          <i class="fab fa-github" aria-hidden="true"></i> GitHub
+        </a>
+        <a href="https://gitlab.com/cserre-combe">
+          <i class="fab fa-gitlab" aria-hidden="true"></i> GitLab
+        </a>
+        <a href="https://fr.linkedin.com/in/chloe-serre-combe-886647185">
+          <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+        </a>
       </div>
     </div>
   </section>
