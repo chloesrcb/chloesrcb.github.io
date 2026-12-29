@@ -271,3 +271,30 @@ a:focus-visible, button:focus-visible { outline:3px solid #bd771e; outline-offse
   letter-spacing: -0.035em;
 }
 
+
+
+.portfolio-research a.portfolio-doc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 13px;
+  background: #e4efed;
+  color: #286d64;
+  border: 1px solid #b6d5cd;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.portfolio-research a.portfolio-doc-link:hover {
+  background: #286d64;
+  color: white;
+}
+
+.portfolio-research a.portfolio-doc-link::before {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  content: "\f15c";
+}
