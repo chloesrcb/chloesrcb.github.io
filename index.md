@@ -16,7 +16,7 @@ translation_url: /fr/
     <div class="portfolio-intro">
       <h1 id="portfolio-title">Chloé<br class="portfolio-title-break"> Serre-Combe</h1>
       <p class="portfolio-role">PhD in Statistics · ATER</p>
-      <p class="portfolio-institutions">University of Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
+      <p class="portfolio-institutions"><a href="https://www.umontpellier.fr/">University of Montpellier</a> · <a href="https://imag.umontpellier.fr/">IMAG</a> · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
       <p class="portfolio-summary">Extreme value theory · Geostatistics · Hydrometeorology</p>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
