@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Home"
+title: "Chloe Serre-Combe"
 description: "Chloe Serre-Combe — researcher in statistics, extreme value theory, spatial statistics and climate science."
 classes: portfolio-home
 author_profile: false
