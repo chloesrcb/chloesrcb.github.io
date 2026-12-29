@@ -19,10 +19,10 @@ description: Chloé Serre-Combe — recherche en statistique, géostatistique et
       <p class="portfolio-role">Docteure en statistique · ATER</p>
       <p class="portfolio-institutions"><a href="https://www.umontpellier.fr/">Université de Montpellier</a> · <a href="https://imag.umontpellier.fr/">IMAG</a> · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
       <p class="portfolio-summary">Théorie des valeurs extrêmes · Géostatistique · Hydrométéorologie</p>
-      <div class="portfolio-actions">
+      <!-- <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/fr/research/' | relative_url }}">Mes recherches →</a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/fr/cv/' | relative_url }}">Mon CV</a>
-      </div>
+      </div> -->
       <div class="portfolio-socials">
         <a href="mailto:chloe.serre-combe@umontpellier.fr">
           <i class="fas fa-envelope" aria-hidden="true"></i> Email
