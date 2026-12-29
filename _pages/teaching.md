@@ -1,8 +1,8 @@
 ---
-title: "Teachings"
+title: ""
 layout: collection
-permalink: /teachings/
-collection: teachings
+permalink: /teaching/
+collection: teaching
 classes: wide
 header:
   overlay_color: "#4bafa2"

@@ -37,13 +37,13 @@ paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 google-site-verification: "6mNgG03CflmG5pEDXjEL18RkEQC-N9NRSk_Z9TNjyW8" # google reference id
-include: ["_pages", "_teachings", "_data"]
+include: ["_pages", "_teaching", "_data"]
 
 collections:
   # reminders:
   #   output: true
   #   permalink: /:collection/:path/
-  teachings:
+  teaching:
     output: true
     permalink: /:collection/:path/
 
@@ -91,7 +91,7 @@ plugins:
 author:
   name   : "Chloe Serre-Combe"
   avatar : "/_data/images/profile.jpg"
-  bio    : "PhD Student in Statistics"
+  bio    : "PhD in Statistics | ATER"
   email: "chloe.serre-combe@umontpellier.fr"
   location: "Montpellier, France"
   github: "chloesrcb"
@@ -130,10 +130,10 @@ defaults:
       toc_icon: "swatchbook"
       sidebar: main
       classes: wide
-  # _teachings
+  # _teaching
   - scope:
       path: ""
-      type: teachings
+      type: teaching
     values:
       layout: single
       author_profile: true

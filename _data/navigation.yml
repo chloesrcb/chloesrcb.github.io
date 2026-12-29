@@ -1,11 +1,7 @@
 main:
   - title: "Research"
     url: /research/
-  - title: "Teachings"
+  - title: "Teaching"
     url: /teachings/
   - title: "CV"
     url: /cv/
-  # - title: "Tags"
-  #   url: /tags/
-  # - title: "About"
-  #   url: /about/
