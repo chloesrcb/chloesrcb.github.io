@@ -15,7 +15,7 @@ author_profile: false
       <h1 id="portfolio-title">Chloe<br class="portfolio-title-break"> Serre-Combe</h1>
       <p class="portfolio-role">PhD in Statistics · ATER</p>
       <p class="portfolio-institutions">University of Montpellier · IMAG · <a href="https://team.inria.fr/lemon/">Inria / LEMON</a></p>
-      <p class="portfolio-summary">My research focuses on statistical modelling of high-resolution precipitation, with particular emphasis on extreme events and spatio-temporal dependence.</p>
+      <p class="portfolio-summary">>Extreme value theory · Geostatistics · Climate science</p>
       <div class="portfolio-actions">
         <a class="portfolio-button portfolio-button--primary" href="{{ '/research/' | relative_url }}">My research <span aria-hidden="true">→</span></a>
         <a class="portfolio-button portfolio-button--outline" href="{{ '/cv/' | relative_url }}">View my CV</a>
@@ -30,18 +30,6 @@ author_profile: false
   </section>
   <section class="portfolio-section" aria-labelledby="interests">
   <h2 id="interests">Research interests</h2>
-
-  <div class="portfolio-interest-grid">
-    <article class="portfolio-interest">
-      <h3>Extreme value theory</h3>
-    </article>
-    <article class="portfolio-interest">
-      <h3>Spatial statistics</h3>
-    </article>
-    <article class="portfolio-interest">
-      <h3>Climate science</h3>
-    </article>
-  </div>
 </section>
   <section class="portfolio-section" aria-labelledby="featured">
     <div class="portfolio-section-head"><h2 id="featured">Research</h2><a href="{{ '/research/' | relative_url }}">All publications &amp; talks →</a></div>
